@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: #080B14;
+  color: #FFFFFF;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -15%, rgba(248, 68, 100, 0.13), transparent 65%),
+    radial-gradient(ellipse 55% 40% at 85% 20%, rgba(56, 189, 248, 0.06), transparent 60%),
+    radial-gradient(ellipse 50% 45% at 15% 75%, rgba(168, 85, 247, 0.06), transparent 60%);
+  background-attachment: fixed;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #080B14;
+}
+::-webkit-scrollbar-thumb {
+  background: #1F2B42;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F84464;
+}
+
+/* Hide scrollbars on horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Glassmorphism utility classes */
+@layer components {
+  .glass-panel {
+    @apply bg-[#111827]/75 backdrop-blur-xl border border-white/10 shadow-cinema;
+  }
+  .glass-card {
+    @apply bg-[#182235]/80 backdrop-blur-md border border-white/[0.08] rounded-2xl;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-5 py-2.5 text-sm font-semibold text-white shadow-glow-soft transition-all duration-200 hover:bg-accent-hover hover:shadow-glow active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-white/[0.07] border border-white/[0.12] px-5 py-2.5 text-sm font-medium text-white backdrop-blur-sm transition-all duration-200 hover:bg-white/[0.12] hover:border-white/20 active:scale-[0.98];
+  }
+  .input-dark {
+    @apply w-full rounded-xl bg-[#0D1322] border border-white/[0.12] px-4 py-2.5 text-sm text-white placeholder:text-slate-500 outline-none transition-all focus:border-accent focus:ring-2 focus:ring-accent/25;
+  }
+  .skeleton {
+    background: linear-gradient(90deg, #111827 25%, #1e2a42 50%, #111827 75%);
+    background-size: 200% 100%;
+    @apply animate-shimmer rounded-xl;
+  }
+}
+
+/* 3D Cinema Auditorium Perspective Stage */
+.auditorium-perspective {
+  perspective: 1200px;
+  perspective-origin: 50% 25%;
+}
+
+.auditorium-stage-3d {
+  transform: rotateX(22deg) translateZ(0);
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.auditorium-stage-2d {
+  transform: rotateX(0deg) translateZ(0);
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cinema-screen-curve {
+  transform: perspective(600px) rotateX(-16deg);
+  box-shadow:
+    0 22px 65px rgba(248, 68, 100, 0.34),
+    0 12px 35px rgba(56, 189, 248, 0.25),
+    inset 0 -2px 10px rgba(255, 255, 255, 0.5);
+}
+
+.screen-beam {
+  background: linear-gradient(
+    180deg,
+    rgba(248, 68, 100, 0.14) 0%,
+    rgba(56, 189, 248, 0.08) 38%,
+    rgba(8, 11, 20, 0) 100%
+  );
+  clip-path: polygon(16% 0%, 84% 0%, 100% 100%, 0% 100%);
+}
+
+/* 3D extruded cinema seat */
+.seat-3d {
+  position: relative;
+  transform-style: preserve-3d;
+  box-shadow:
+    inset 0 2px 3px rgba(255, 255, 255, 0.22),
+    inset 0 -3px 0 rgba(0, 0, 0, 0.45),
+    0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Ticket holographic shimmer */
+.ticket-holo {
+  background-image:
+    linear-gradient(125deg, rgba(255, 255, 255, 0) 30%, rgba(248, 68, 100, 0.12) 48%, rgba(56, 189, 248, 0.12) 55%, rgba(255, 255, 255, 0) 70%);
+  background-size: 260% 260%;
+}
+
+/* Print styling for Digital Ticket */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    background-image: none !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-ticket {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}
