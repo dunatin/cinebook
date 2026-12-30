@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#07111d"/>
+      <stop offset="42%" stop-color="#14324a"/>
+      <stop offset="72%" stop-color="#1f6363"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.75"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="62%" cy="56%" r="36%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#080b14" stop-opacity="0.96"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#sky)"/>
+  <circle cx="372" cy="500" r="240" fill="url(#sun)"/>
+  <path d="M0 540 L120 360 L230 460 L370 290 L520 430 L600 350 L600 900 L0 900 Z" fill="#0d2330" opacity="0.85"/>
+  <path d="M0 610 L180 420 L310 520 L460 390 L600 490 L600 900 L0 900 Z" fill="#0b1a26" opacity="0.92"/>
+  <g fill="#08121c">
+    <rect x="0" y="620" width="600" height="28"/>
+    <path d="M40 648 h90 v252 h-90 z M62 690 a23 23 0 0 1 46 0 v210 h-46 z" fill-rule="evenodd"/>
+    <path d="M190 648 h100 v252 h-100 z M215 692 a25 25 0 0 1 50 0 v208 h-50 z" fill-rule="evenodd"/>
+    <path d="M350 648 h100 v252 h-100 z M375 692 a25 25 0 0 1 50 0 v208 h-50 z" fill-rule="evenodd"/>
+    <path d="M510 648 h90 v252 h-90 z M532 690 a23 23 0 0 1 46 0 v210 h-46 z" fill-rule="evenodd"/>
+  </g>
+  <rect x="240" y="592" width="130" height="28" rx="4" fill="#1e293b"/>
+  <rect x="255" y="599" width="18" height="10" rx="2" fill="#fbbf24" opacity="0.95"/>
+  <rect x="280" y="599" width="18" height="10" rx="2" fill="#fbbf24" opacity="0.85"/>
+  <rect x="305" y="599" width="18" height="10" rx="2" fill="#fbbf24" opacity="0.9"/>
+  <rect x="330" y="599" width="18" height="10" rx="2" fill="#fbbf24" opacity="0.7"/>
+  <g fill="#e2e8f0" opacity="0.22">
+    <circle cx="235" cy="560" r="24"/><circle cx="205" cy="530" r="34"/><circle cx="165" cy="495" r="46"/><circle cx="120" cy="465" r="55"/>
+  </g>
+  <g stroke="#bae6fd" stroke-opacity="0.16" stroke-width="1.2">
+    <line x1="90" y1="0" x2="20" y2="900"/><line x1="170" y1="0" x2="100" y2="900"/><line x1="290" y1="0" x2="220" y2="900"/>
+    <line x1="410" y1="0" x2="340" y2="900"/><line x1="510" y1="0" x2="440" y2="900"/><line x1="580" y1="0" x2="510" y2="900"/>
+  </g>
+  <rect y="560" width="600" height="340" fill="url(#mist)"/>
+</svg>
